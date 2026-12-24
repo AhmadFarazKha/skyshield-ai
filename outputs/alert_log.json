@@ -1,0 +1,168 @@
+{
+ "alerts": [
+  {
+   "site_id": "base-01",
+   "track_id": 0,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.718,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "base-01",
+   "track_id": 4,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.655,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "airfield-01",
+   "track_id": 1,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.693,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "airfield-01",
+   "track_id": 2,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.399,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "airfield-01",
+   "track_id": 8,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.771,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "depot-01",
+   "track_id": 1,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.643,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "depot-01",
+   "track_id": 3,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.805,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "depot-01",
+   "track_id": 4,
+   "layer": "outer_warning",
+   "level": "WATCH",
+   "escalate_to": "site_operator",
+   "confidence": 0.613,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "depot-01",
+   "track_id": 5,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.77,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "depot-01",
+   "track_id": 11,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.812,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 0,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.528,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 1,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.509,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 2,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.209,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 6,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.664,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 9,
+   "layer": "inner_alert",
+   "level": "ALERT",
+   "escalate_to": "sector_command",
+   "confidence": 0.51,
+   "human_decision_required": true
+  },
+  {
+   "site_id": "border-01",
+   "track_id": 12,
+   "layer": "critical",
+   "level": "CRITICAL",
+   "escalate_to": "hq",
+   "confidence": 0.459,
+   "human_decision_required": true
+  }
+ ],
+ "zone_alerts": [
+  {
+   "track_id": 0,
+   "alert_frame": 59,
+   "predicted_entry_s": 4.63,
+   "confidence": 0.437,
+   "gt_kind": "drone",
+   "gt_entry_frame": 208,
+   "lead_time_s": 7.45
+  },
+  {
+   "track_id": 4,
+   "alert_frame": 59,
+   "predicted_entry_s": 5.17,
+   "confidence": 0.457,
+   "gt_kind": "drone",
+   "gt_entry_frame": 201,
+   "lead_time_s": 7.1
+  }
+ ]
+}

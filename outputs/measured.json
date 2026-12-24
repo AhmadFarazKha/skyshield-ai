@@ -1,0 +1,660 @@
+{
+ "benchmark": "synthetic aerial-scene suite (programmatically generated, labelled synthetic)",
+ "scenarios": [
+  "protected_zone_approach",
+  "bird_flock_crossing",
+  "mixed_traffic",
+  "distant_tiny_objects",
+  "cloud_clutter_hover"
+ ],
+ "frames_processed": 1100,
+ "objects_total": 46,
+ "drones_total": 18,
+ "birds_total": 28,
+ "labelled_tracks": 45,
+ "detection": {
+  "tp": 9168,
+  "fp": 0,
+  "fn": 223,
+  "precision": 1.0,
+  "recall": 0.9762538600787989,
+  "f1": 0.9879842663936634
+ },
+ "id_switches": 5,
+ "ablation": {
+  "appearance": {
+   "tp": 3,
+   "fp": 0,
+   "tn": 28,
+   "fn": 14,
+   "accuracy": 0.6888888888888889,
+   "drone_recall": 0.17647058823529413,
+   "bird_false_alarm_rate": 0.0,
+   "precision": 1.0
+  },
+  "wingbeat": {
+   "tp": 17,
+   "fp": 0,
+   "tn": 28,
+   "fn": 0,
+   "accuracy": 1.0,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0,
+   "precision": 1.0
+  },
+  "jitter": {
+   "tp": 17,
+   "fp": 3,
+   "tn": 25,
+   "fn": 0,
+   "accuracy": 0.9333333333333333,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.10714285714285714,
+   "precision": 0.85
+  },
+  "physics": {
+   "tp": 14,
+   "fp": 2,
+   "tn": 26,
+   "fn": 3,
+   "accuracy": 0.8888888888888888,
+   "drone_recall": 0.8235294117647058,
+   "bird_false_alarm_rate": 0.07142857142857142,
+   "precision": 0.875
+  },
+  "fusion": {
+   "tp": 17,
+   "fp": 0,
+   "tn": 28,
+   "fn": 0,
+   "accuracy": 1.0,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0,
+   "precision": 1.0
+  }
+ },
+ "alerts": [
+  {
+   "track_id": 0,
+   "alert_frame": 59,
+   "predicted_entry_s": 4.63,
+   "confidence": 0.437,
+   "gt_kind": "drone",
+   "gt_entry_frame": 208,
+   "lead_time_s": 7.45
+  },
+  {
+   "track_id": 4,
+   "alert_frame": 59,
+   "predicted_entry_s": 5.17,
+   "confidence": 0.457,
+   "gt_kind": "drone",
+   "gt_entry_frame": 201,
+   "lead_time_s": 7.1
+  }
+ ],
+ "alert_lead_time_s_mean": 7.275,
+ "pd_by_size_bin": {
+  "tiny_lt4px": {
+   "detected": 3157,
+   "total": 3159,
+   "pd": 0.9993668882557771
+  },
+  "small_4_6px": {
+   "detected": 4566,
+   "total": 4571,
+   "pd": 0.9989061474513236
+  },
+  "medium_gt6px": {
+   "detected": 1654,
+   "total": 1661,
+   "pd": 0.9957856712823601
+  }
+ },
+ "runtime_ms_per_frame": 9.226507472727379,
+ "scene_generation_s": 7.260345149999921,
+ "pipeline_s": 10.149158220000118,
+ "sensor_ablation_early": {
+  "camera_only": {
+   "tp": 17,
+   "fp": 1,
+   "tn": 27,
+   "fn": 0,
+   "accuracy": 0.9777777777777777,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.03571428571428571
+  },
+  "camera+thermal": {
+   "tp": 17,
+   "fp": 0,
+   "tn": 28,
+   "fn": 0,
+   "accuracy": 1.0,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0
+  },
+  "camera+rf": {
+   "tp": 17,
+   "fp": 0,
+   "tn": 28,
+   "fn": 0,
+   "accuracy": 1.0,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0
+  },
+  "camera+acoustic": {
+   "tp": 17,
+   "fp": 1,
+   "tn": 27,
+   "fn": 0,
+   "accuracy": 0.9777777777777777,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.03571428571428571
+  },
+  "camera+radar": {
+   "tp": 16,
+   "fp": 2,
+   "tn": 26,
+   "fn": 1,
+   "accuracy": 0.9333333333333333,
+   "drone_recall": 0.9411764705882353,
+   "bird_false_alarm_rate": 0.07142857142857142
+  },
+  "full_multisensor": {
+   "tp": 17,
+   "fp": 0,
+   "tn": 28,
+   "fn": 0,
+   "accuracy": 1.0,
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0
+  },
+  "rf_silent_fiber_optic": {
+   "tp": 16,
+   "fp": 1,
+   "tn": 27,
+   "fn": 1,
+   "accuracy": 0.9555555555555556,
+   "drone_recall": 0.9411764705882353,
+   "bird_false_alarm_rate": 0.03571428571428571
+  }
+ },
+ "sites": [
+  {
+   "site_id": "base-01",
+   "name": "Main Base",
+   "type": "base",
+   "alert_level": "CRITICAL",
+   "drone_tracks": 2,
+   "bird_tracks_filtered": 3,
+   "alerts": [
+    {
+     "site_id": "base-01",
+     "track_id": 0,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.718,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "base-01",
+     "track_id": 4,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.655,
+     "human_decision_required": true
+    }
+   ]
+  },
+  {
+   "site_id": "airfield-01",
+   "name": "Airfield",
+   "type": "airfield",
+   "alert_level": "CRITICAL",
+   "drone_tracks": 4,
+   "bird_tracks_filtered": 6,
+   "alerts": [
+    {
+     "site_id": "airfield-01",
+     "track_id": 1,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.693,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "airfield-01",
+     "track_id": 2,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.399,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "airfield-01",
+     "track_id": 8,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.771,
+     "human_decision_required": true
+    }
+   ]
+  },
+  {
+   "site_id": "depot-01",
+   "name": "Logistics Depot",
+   "type": "depot",
+   "alert_level": "CRITICAL",
+   "drone_tracks": 5,
+   "bird_tracks_filtered": 4,
+   "alerts": [
+    {
+     "site_id": "depot-01",
+     "track_id": 1,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.643,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "depot-01",
+     "track_id": 3,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.805,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "depot-01",
+     "track_id": 4,
+     "layer": "outer_warning",
+     "level": "WATCH",
+     "escalate_to": "site_operator",
+     "confidence": 0.613,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "depot-01",
+     "track_id": 5,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.77,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "depot-01",
+     "track_id": 11,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.812,
+     "human_decision_required": true
+    }
+   ]
+  },
+  {
+   "site_id": "border-01",
+   "name": "Border Post",
+   "type": "border_post",
+   "alert_level": "CRITICAL",
+   "drone_tracks": 6,
+   "bird_tracks_filtered": 6,
+   "alerts": [
+    {
+     "site_id": "border-01",
+     "track_id": 0,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.528,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "border-01",
+     "track_id": 1,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.509,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "border-01",
+     "track_id": 2,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.209,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "border-01",
+     "track_id": 6,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.664,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "border-01",
+     "track_id": 9,
+     "layer": "inner_alert",
+     "level": "ALERT",
+     "escalate_to": "sector_command",
+     "confidence": 0.51,
+     "human_decision_required": true
+    },
+    {
+     "site_id": "border-01",
+     "track_id": 12,
+     "layer": "critical",
+     "level": "CRITICAL",
+     "escalate_to": "hq",
+     "confidence": 0.459,
+     "human_decision_required": true
+    }
+   ]
+  },
+  {
+   "site_id": "airfield-02",
+   "name": "Airfield Bird Watch",
+   "type": "airfield",
+   "alert_level": "CLEAR",
+   "drone_tracks": 0,
+   "bird_tracks_filtered": 9,
+   "alerts": []
+  }
+ ],
+ "modules": {
+  "counter_drone": {
+   "purpose": "Detect/classify/track drones, alert before zone entry",
+   "drone_recall": 1.0,
+   "bird_false_alarm_rate": 0.0,
+   "alert_lead_time_s": 7.275,
+   "alerts_raised": 2
+  },
+  "perimeter_intrusion": {
+   "purpose": "Layered perimeter zones (outer/inner/critical) per site",
+   "drone_intrusion_alerts": 16,
+   "bird_tracks_filtered_no_alert": 28,
+   "sites_monitored": 5
+  },
+  "convoy_asset_protection": {
+   "purpose": "Aerial threat watch over convoy/asset routes",
+   "drone_tracks_checked": 17,
+   "closing_tracks_flagged": 15
+  },
+  "logistics_inventory": {
+   "purpose": "Count vehicles/assets from aerial view for logistics",
+   "ground_truth_objects": 10.181818181818182,
+   "mean_detected_count": 8.545454545454545,
+   "count_error_pct": 16.071428571428577
+  },
+  "disaster_relief_mapping": {
+   "purpose": "Flood/earthquake/rescue aerial mapping coverage",
+   "grid_cells": 40,
+   "cells_mapped": 26,
+   "coverage_pct": 65.0,
+   "cells_flagged_for_tasking": 14
+  }
+ },
+ "lost_track_escalations": [
+  {
+   "type": "LOST_TRACK_ESCALATION",
+   "track_id": 0,
+   "lost_frame": 131,
+   "distance_px": 176.8,
+   "layer": "approach_corridor",
+   "predicted_zone_entry_s": null,
+   "search_cone_deg": 35,
+   "state": "ACTIVE_THREAT_CONE",
+   "assumed_crashed": false,
+   "human_decision_required": true
+  },
+  {
+   "type": "LOST_TRACK_ESCALATION",
+   "track_id": 4,
+   "lost_frame": 131,
+   "distance_px": 224.6,
+   "layer": "approach_corridor",
+   "predicted_zone_entry_s": null,
+   "search_cone_deg": 35,
+   "state": "ACTIVE_THREAT_CONE",
+   "assumed_crashed": false,
+   "human_decision_required": true
+  }
+ ],
+ "saturation_triage": {
+  "drone_tracks": 17,
+  "groups": [
+   {
+    "group_size": 12,
+    "track_ids": [
+     0,
+     4,
+     1,
+     2,
+     0,
+     1,
+     2,
+     6,
+     12,
+     1,
+     5,
+     11
+    ],
+    "earliest_eta_s": 0.0,
+    "max_confidence": 0.812,
+    "priority": 1
+   },
+   {
+    "group_size": 2,
+    "track_ids": [
+     11,
+     4
+    ],
+    "earliest_eta_s": 2.6,
+    "max_confidence": 0.613,
+    "priority": 2
+   },
+   {
+    "group_size": 2,
+    "track_ids": [
+     8,
+     9
+    ],
+    "earliest_eta_s": null,
+    "max_confidence": 0.771,
+    "priority": 3
+   },
+   {
+    "group_size": 1,
+    "track_ids": [
+     3
+    ],
+    "earliest_eta_s": null,
+    "max_confidence": 0.805,
+    "priority": 4
+   }
+  ],
+  "alerts_after_dedup": 4
+ },
+ "far_budget": {
+  "false_alerts": 0,
+  "footage_seconds": 55.0,
+  "false_alerts_per_hour": 0.0
+ },
+ "audit_replay": {
+  "events_replayed": 61,
+  "alerts_reconstructed": 16,
+  "tracks_classified": 45,
+  "sites_seen": [
+   "airfield-01",
+   "airfield-02",
+   "base-01",
+   "border-01",
+   "depot-01"
+  ]
+ },
+ "command_view": {
+  "role": "hq",
+  "visible_alerts": [
+   {
+    "site_id": "base-01",
+    "track_id": 0,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.718,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "base-01",
+    "track_id": 4,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.655,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "airfield-01",
+    "track_id": 1,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.693,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "airfield-01",
+    "track_id": 2,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.399,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "airfield-01",
+    "track_id": 8,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.771,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "depot-01",
+    "track_id": 1,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.643,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "depot-01",
+    "track_id": 3,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.805,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "depot-01",
+    "track_id": 4,
+    "layer": "outer_warning",
+    "level": "WATCH",
+    "escalate_to": "site_operator",
+    "confidence": 0.613,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "depot-01",
+    "track_id": 5,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.77,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "depot-01",
+    "track_id": 11,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.812,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 0,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.528,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 1,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.509,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 2,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.209,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 6,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.664,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 9,
+    "layer": "inner_alert",
+    "level": "ALERT",
+    "escalate_to": "sector_command",
+    "confidence": 0.51,
+    "human_decision_required": true
+   },
+   {
+    "site_id": "border-01",
+    "track_id": 12,
+    "layer": "critical",
+    "level": "CRITICAL",
+    "escalate_to": "hq",
+    "confidence": 0.459,
+    "human_decision_required": true
+   }
+  ],
+  "total_sites": 5,
+  "sites_at_alert": 4,
+  "audit_events": 61
+ }
+}

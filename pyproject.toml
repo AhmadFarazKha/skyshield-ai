@@ -1,0 +1,6 @@
+[project]
+name = "skyshield-ai"
+version = "1.0.0"
+description = "Hybrid defense-wide counter-drone detection/alerting platform with AeroSignature Fusion"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pillow"]
